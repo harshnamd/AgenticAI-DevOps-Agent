@@ -235,6 +235,8 @@ Filesystem access is resolved against a fixed base directory and any traversal a
 
 ## Author
 
+
+**Nakshatra-Vashistha** · [@harshnamd](https://github.com/Nakshatra-Vashistha)
 **Harsh Namdev** · [@harshnamd](https://github.com/harshnamd)
 
 If this project helps you, a star on the repo is always appreciated.
